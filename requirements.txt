@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pandas
+openpyxl
+langchain
+chromadb
+python-dotenv
+pydantic
